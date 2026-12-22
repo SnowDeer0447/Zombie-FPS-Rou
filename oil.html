@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#211e23">
+  <title>增量模式 · CLANG!</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" as="font" href="./fonts/SmileySans.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./oil/ui.css">
+</head>
+<body>
+  <canvas id="field" aria-label="增量模式第一人称游戏" tabindex="-1"></canvas>
+  <div id="hud" hidden></div>
+  <div id="touch" hidden></div>
+  <div id="panel" hidden></div>
+  <div id="notices" aria-live="polite"></div>
+  <div id="load">
+    <div class="loader">
+      <div class="serial">CLANG! &nbsp; / &nbsp; OUTPOST &nbsp; 07</div>
+      <h1>增量模式</h1>
+      <div class="rail"><i id="loadBar"></i></div>
+      <span id="loading">正在开往前哨…</span>
+    </div>
+  </div>
+  <script type="module" src="./oil/main.js"></script>
+</body></html>
